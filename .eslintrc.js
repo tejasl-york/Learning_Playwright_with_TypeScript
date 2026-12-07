@@ -7,11 +7,11 @@ module.exports = {
     'plugin:prettier/recommended',
   ],
   rules: {
-    'prettier/prettier': 'warn',
-    '@typescript-eslint/no-unused-vars': 'warn',
-    '@typescript-eslint/no-explicit-any': 'warn',
-    'no-console': 'off',
-  },
+  'prettier/prettier': 'error',           // was 'warn'
+  '@typescript-eslint/no-unused-vars': 'error',  // was 'warn'
+  '@typescript-eslint/no-explicit-any': 'warn',  // keep as warn (sometimes any is needed)
+  'no-console': 'off',
+},
   env: {
     node: true,
     es2021: true,
