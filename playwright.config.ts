@@ -112,7 +112,7 @@ export default defineConfig({
   // "html" = generates an HTML report you can open in browser
   // "list" = simple terminal output
   // You can use multiple reporters at once
-  reporter: "html",
+  reporter: [["list"], ["html"], ["allure-playwright"]],
 
   // USE: shared settings for all tests
   use: {
